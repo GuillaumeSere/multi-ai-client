@@ -1,0 +1,35 @@
+# Source TypeScript
+src/
+tsconfig.json
+
+# Dev / build tools
+node_modules/
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Tests
+test/
+tests/
+__tests__/
+
+# Configs inutiles en prod
+.eslintrc*
+.prettierrc*
+.gitignore
+
+# Docs internes (optionnel)
+docs/
+
+# Environment
+.env
+.env.*
+
+# Build (NE PAS inclure source non build)
+!dist/
+
+# Keep only dist in npm package
