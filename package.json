@@ -1,0 +1,29 @@
+{
+  "name": "unified-ai",
+  "version": "1.3.5",
+  "description": "Unified AI SDK for OpenAI, Claude, Gemini and Mistral",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup src/index.ts --format esm",
+    "dev": "tsup src/index.ts --watch"
+  },
+  "keywords": [
+    "ai",
+    "openai",
+    "claude",
+    "gemini",
+    "mistral",
+    "sdk",
+    "llm",
+    "typescript"
+  ],
+  "author": "Guillaume SERE",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  },
+  "types": "dist/index.d.ts"
+}
