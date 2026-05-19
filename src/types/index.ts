@@ -4,12 +4,22 @@ export type AIProvider =
   | "gemini"
   | "mistral"
 
-export type ChatOptions = {
-  temperature?: number
-  maxTokens?: number
-}
 
 export type StreamChunk = {
   content: string
   done: boolean
+}
+
+export type RetryOptions = {
+  attempts?: number
+  delay?: number
+}
+
+export type ChatOptions = {
+  model?: string
+  temperature?: number
+  maxTokens?: number
+  stream?: boolean
+
+  retry?: RetryOptions
 }

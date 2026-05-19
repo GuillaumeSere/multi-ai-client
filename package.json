@@ -4,7 +4,8 @@
   "description": "Unified AI SDK for OpenAI, Claude, Gemini and Mistral",
   "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "build": "tsup src/index.ts --format esm",
     "dev": "tsup src/index.ts --watch"
   },
@@ -22,8 +23,10 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@types/node": "^20.14.0",
     "tsup": "^8.5.1",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vitest": "^1.5.5"
   },
   "types": "dist/index.d.ts"
 }
